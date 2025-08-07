@@ -1,0 +1,11 @@
+C:\Dev\10_projects\_private\rust-cli\target\debug\deps\libconsole-14c4f479bbe09e8c.rmeta: C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\lib.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\common_term.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\kb.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\term.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\utils.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\windows_term\mod.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\ansi.rs
+
+C:\Dev\10_projects\_private\rust-cli\target\debug\deps\console-14c4f479bbe09e8c.d: C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\lib.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\common_term.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\kb.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\term.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\utils.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\windows_term\mod.rs C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\ansi.rs
+
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\lib.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\common_term.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\kb.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\term.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\utils.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\windows_term\mod.rs:
+C:\Users\olesc\.cargo\registry\src\index.crates.io-6f17d22bba15001f\console-0.15.11\src\ansi.rs:
